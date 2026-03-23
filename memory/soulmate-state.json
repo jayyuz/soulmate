@@ -1,0 +1,94 @@
+{
+  "createdAt": 1773975733328,
+  "lastInteraction": 1773980150205,
+  "intimacy": 10,
+  "level": 1,
+  "streak": 0,
+  "totalDays": 0,
+  "currentPersona": "gentle",
+  "unlockedPersonas": [
+    "gentle"
+  ],
+  "achievements": [],
+  "totalMessages": 5,
+  "totalDateEvents": 0,
+  "longestConversation": 0,
+  "petName": "宝贝",
+  "yourName": "亲爱的",
+  "vitals": {
+    "hunger": 20.082515,
+    "energy": 79.8762275,
+    "boredom": 0.7622750000000007,
+    "loneliness": 1.019639999999999
+  },
+  "lastVitalUpdate": 1773980150205,
+  "isSleeping": false,
+  "lastMealAt": 1773977756724,
+  "emotion": {
+    "primaryMood": "happy",
+    "moodIntensity": 34,
+    "patience": 88.69999999999999,
+    "affection": 77.19722666666667,
+    "irritation": 0
+  },
+  "moodHistory": [
+    {
+      "timestamp": 1773977738814,
+      "mood": "hungry",
+      "trigger": "cli_refresh"
+    },
+    {
+      "timestamp": 1773977763271,
+      "mood": "sad",
+      "trigger": "cli_refresh"
+    },
+    {
+      "timestamp": 1773980001678,
+      "mood": "happy",
+      "trigger": "cli_refresh"
+    }
+  ],
+  "todayFlags": {
+    "date": "2026-03-20",
+    "saidMorning": true,
+    "saidNight": false,
+    "complainedHungry": 0,
+    "proactiveCount": 0,
+    "mealsHad": 1
+  },
+  "recentTopics": [],
+  "userPreferences": {},
+  "sleepRhythm": {
+    "hourlyActivity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.045,
+      0.15,
+      0.045,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "totalSamples": 1,
+    "lastSampleDate": "2026-03-20",
+    "inferredBedtime": 23,
+    "inferredWakeTime": 7,
+    "confidence": 0.02
+  }
+}

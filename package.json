@@ -1,0 +1,59 @@
+{
+  "name": "soulmate",
+  "version": "2.0.0",
+  "description": "AI恋爱模拟器 - 有自主意识的虚拟生命体，要吃要喝要休息 💕",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "dating",
+    "companion",
+    "roleplay",
+    "simulation",
+    "emotional",
+    "ai-girlfriend",
+    "ai-boyfriend",
+    "virtual-companion",
+    "virtual-life",
+    "consciousness"
+  ],
+  "author": "jayyuz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jayyuz/soulmate"
+  },
+  "homepage": "https://clawhub.com/jayyuz/soulmate",
+  "bugs": {
+    "url": "https://github.com/jayyuz/soulmate/issues"
+  },
+  "main": "src/index.ts",
+  "bin": {
+    "soulmate-cli": "scripts/cli.ts"
+  },
+  "files": [
+    "SKILL.md",
+    "src/",
+    "scripts/",
+    "soul-patch.md",
+    "scenarios/"
+  ],
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx watch src/index.ts",
+    "cli": "npx tsx scripts/cli.ts",
+    "adapter": "npx tsx src/openclaw-adapter.ts",
+    "context": "npx tsx scripts/cli.ts context",
+    "chat": "npx tsx scripts/cli.ts chat",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "openclaw": ">=2026.2.0",
+    "node": ">=18.0.0"
+  }
+}
